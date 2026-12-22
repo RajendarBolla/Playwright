@@ -1,0 +1,23 @@
+{
+  "name": "playwright-poc",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:api": "npx playwright test Api.spec.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "allure-playwright": "^3.10.2",
+    "playwright": "^1.61.1"
+  },
+  "dependencies": {
+    "playwright-core": "^1.61.1"
+  },
+  "description": ""
+}

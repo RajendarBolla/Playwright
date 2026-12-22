@@ -1,0 +1,280 @@
+<testsuites id="" name="" tests="18" failures="2" skipped="0" errors="3" time="158.42703400000002">
+<testsuite name="AddToCart.spec.js" timestamp="2026-12-22T17:23:40.084Z" hostname="chromium" tests="1" failures="0" skipped="0" time="8.092" errors="0">
+<testcase name="Add a product to the cart" classname="AddToCart.spec.js" time="8.092">
+</testcase>
+</testsuite>
+<testsuite name="Api.spec.js" timestamp="2026-12-22T17:23:40.084Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.075" errors="0">
+<testcase name="API request context supports chained requests" classname="Api.spec.js" time="1.075">
+</testcase>
+</testsuite>
+<testsuite name="Authenticated.spec.js" timestamp="2026-12-22T17:23:40.084Z" hostname="chromium" tests="1" failures="0" skipped="0" time="4.766" errors="0">
+<testcase name="Reuse an authenticated session" classname="Authenticated.spec.js" time="4.766">
+</testcase>
+</testsuite>
+<testsuite name="login.spec.js" timestamp="2026-12-22T17:23:40.084Z" hostname="chromium" tests="1" failures="0" skipped="0" time="8.122" errors="0">
+<testcase name="Login with valid credentials" classname="login.spec.js" time="8.122">
+</testcase>
+</testsuite>
+<testsuite name="Network.spec.js" timestamp="2026-12-22T17:23:40.084Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.753" errors="0">
+<testcase name="Mock and validate a network request" classname="Network.spec.js" time="1.753">
+</testcase>
+</testsuite>
+<testsuite name="PlaceOrder.spec.js" timestamp="2026-12-22T17:23:40.084Z" hostname="chromium" tests="1" failures="0" skipped="0" time="3.369" errors="0">
+<testcase name="Place an order" classname="PlaceOrder.spec.js" time="3.369">
+</testcase>
+</testsuite>
+<testsuite name="AddToCart.spec.js" timestamp="2026-12-22T17:23:40.084Z" hostname="firefox" tests="1" failures="0" skipped="0" time="35.533" errors="1">
+<testcase name="Add a product to the cart" classname="AddToCart.spec.js" time="35.533">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\AddToCart-Add-a-product-to-the-cart-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\AddToCart-Add-a-product-to-the-cart-firefox\video.webm]]
+
+[[ATTACHMENT|test-results\AddToCart-Add-a-product-to-the-cart-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\AddToCart-Add-a-product-to-the-cart-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded while setting up &quot;authenticatedPage&quot;." type="Error">
+<![CDATA[  [firefox] › AddToCart.spec.js:3:1 › Add a product to the cart ────────────────────────────────────
+
+    Test timeout of 30000ms exceeded while setting up "authenticatedPage".
+
+    Error: locator.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for getByTestId('password')
+        - locator resolved to <input value="" id="password" type="password" name="password" autocorrect="off" data-test="password" aria-label="Password" autocapitalize="none" placeholder="Password" class="input_error form_input"/>
+        - fill("secret_sauce")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+       at ..\Pages\LoginPage.js:25
+
+      23 |
+      24 |     await expect(this.password).toBeVisible();
+    > 25 |     await this.password.fill(password);
+         |                         ^
+      26 |
+      27 |     await this.loginButton.click();
+      28 |   }
+        at LoginPage.login (D:\Playwright POC\Pages\LoginPage.js:25:25)
+        at Object.authenticatedPage (D:\Playwright POC\Fixtures\ui.fixture.js:29:5)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\AddToCart-Add-a-product-to-the-cart-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\AddToCart-Add-a-product-to-the-cart-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\AddToCart-Add-a-product-to-the-cart-firefox\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\AddToCart-Add-a-product-to-the-cart-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\AddToCart-Add-a-product-to-the-cart-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="Api.spec.js" timestamp="2026-12-22T17:23:40.084Z" hostname="firefox" tests="1" failures="0" skipped="0" time="0.349" errors="0">
+<testcase name="API request context supports chained requests" classname="Api.spec.js" time="0.349">
+</testcase>
+</testsuite>
+<testsuite name="Authenticated.spec.js" timestamp="2026-12-22T17:23:40.084Z" hostname="firefox" tests="1" failures="0" skipped="0" time="11.276" errors="0">
+<testcase name="Reuse an authenticated session" classname="Authenticated.spec.js" time="11.276">
+</testcase>
+</testsuite>
+<testsuite name="login.spec.js" timestamp="2026-12-22T17:23:40.084Z" hostname="firefox" tests="1" failures="0" skipped="0" time="35.633" errors="1">
+<testcase name="Login with valid credentials" classname="login.spec.js" time="35.633">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\login-Login-with-valid-credentials-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\login-Login-with-valid-credentials-firefox\video.webm]]
+
+[[ATTACHMENT|test-results\login-Login-with-valid-credentials-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\login-Login-with-valid-credentials-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded." type="Error">
+<![CDATA[  [firefox] › login.spec.js:3:1 › Login with valid credentials ─────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\login-Login-with-valid-credentials-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\login-Login-with-valid-credentials-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\login-Login-with-valid-credentials-firefox\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\login-Login-with-valid-credentials-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\login-Login-with-valid-credentials-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="Network.spec.js" timestamp="2026-12-22T17:23:40.084Z" hostname="firefox" tests="1" failures="0" skipped="0" time="17.42" errors="0">
+<testcase name="Mock and validate a network request" classname="Network.spec.js" time="17.42">
+</testcase>
+</testsuite>
+<testsuite name="PlaceOrder.spec.js" timestamp="2026-12-22T17:23:40.084Z" hostname="firefox" tests="1" failures="0" skipped="0" time="36.954" errors="1">
+<testcase name="Place an order" classname="PlaceOrder.spec.js" time="36.954">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\PlaceOrder-Place-an-order-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\PlaceOrder-Place-an-order-firefox\video.webm]]
+
+[[ATTACHMENT|test-results\PlaceOrder-Place-an-order-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\PlaceOrder-Place-an-order-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded while setting up &quot;authenticatedPage&quot;." type="Error">
+<![CDATA[  [firefox] › PlaceOrder.spec.js:9:1 › Place an order ──────────────────────────────────────────────
+
+    Test timeout of 30000ms exceeded while setting up "authenticatedPage".
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\PlaceOrder-Place-an-order-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\PlaceOrder-Place-an-order-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\PlaceOrder-Place-an-order-firefox\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\PlaceOrder-Place-an-order-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\PlaceOrder-Place-an-order-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="AddToCart.spec.js" timestamp="2026-12-22T17:23:40.084Z" hostname="webkit" tests="1" failures="0" skipped="0" time="3.477" errors="0">
+<testcase name="Add a product to the cart" classname="AddToCart.spec.js" time="3.477">
+</testcase>
+</testsuite>
+<testsuite name="Api.spec.js" timestamp="2026-12-22T17:23:40.084Z" hostname="webkit" tests="1" failures="0" skipped="0" time="0.343" errors="0">
+<testcase name="API request context supports chained requests" classname="Api.spec.js" time="0.343">
+</testcase>
+</testsuite>
+<testsuite name="Authenticated.spec.js" timestamp="2026-12-22T17:23:40.084Z" hostname="webkit" tests="1" failures="0" skipped="0" time="3.244" errors="0">
+<testcase name="Reuse an authenticated session" classname="Authenticated.spec.js" time="3.244">
+</testcase>
+</testsuite>
+<testsuite name="login.spec.js" timestamp="2026-12-22T17:23:40.084Z" hostname="webkit" tests="1" failures="1" skipped="0" time="3.338" errors="0">
+<testcase name="Login with valid credentials" classname="login.spec.js" time="3.338">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\login-Login-with-valid-credentials-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\login-Login-with-valid-credentials-webkit\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [webkit] › login.spec.js:3:1 › Login with valid credentials ──────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByTestId('product-sort-container')
+    Expected: visible
+    Received: undefined
+
+
+       at ..\Pages\LoginPage.js:32
+
+      30 |   async verifyLoginSuccessful() {
+      31 |     await expect(this.shoppingCart).toBeVisible();
+    > 32 |     await expect(this.productSort).toBeVisible();
+         |                                    ^
+      33 |     await expect(this.title).toBeVisible();
+      34 |   }
+      35 | }
+        at LoginPage.verifyLoginSuccessful (D:\Playwright POC\Pages\LoginPage.js:32:36)
+        at D:\Playwright POC\TestCases\login.spec.js:9:3
+
+    Error Context: ..\test-results\login-Login-with-valid-credentials-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\login-Login-with-valid-credentials-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\login-Login-with-valid-credentials-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="Network.spec.js" timestamp="2026-12-22T17:23:40.084Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.262" errors="0">
+<testcase name="Mock and validate a network request" classname="Network.spec.js" time="1.262">
+</testcase>
+</testsuite>
+<testsuite name="PlaceOrder.spec.js" timestamp="2026-12-22T17:23:40.084Z" hostname="webkit" tests="1" failures="1" skipped="0" time="4.063" errors="0">
+<testcase name="Place an order" classname="PlaceOrder.spec.js" time="4.063">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\PlaceOrder-Place-an-order-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\PlaceOrder-Place-an-order-webkit\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [webkit] › PlaceOrder.spec.js:9:1 › Place an order ───────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByTestId('product-sort-container')
+    Expected: visible
+    Received: undefined
+
+
+       at ..\Pages\LoginPage.js:32
+
+      30 |   async verifyLoginSuccessful() {
+      31 |     await expect(this.shoppingCart).toBeVisible();
+    > 32 |     await expect(this.productSort).toBeVisible();
+         |                                    ^
+      33 |     await expect(this.title).toBeVisible();
+      34 |   }
+      35 | }
+        at LoginPage.verifyLoginSuccessful (D:\Playwright POC\Pages\LoginPage.js:32:36)
+        at Object.authenticatedPage (D:\Playwright POC\Fixtures\ui.fixture.js:30:5)
+
+    Error Context: ..\test-results\PlaceOrder-Place-an-order-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\PlaceOrder-Place-an-order-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\PlaceOrder-Place-an-order-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>

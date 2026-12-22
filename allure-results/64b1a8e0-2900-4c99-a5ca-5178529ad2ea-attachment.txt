@@ -1,0 +1,12 @@
+[
+  {
+    name: 'session-username',
+    value: 'visual_user',
+    domain: 'www.saucedemo.com',
+    path: '/',
+    expires: 1797963130,
+    httpOnly: false,
+    secure: false,
+    sameSite: 'Lax'
+  }
+]
